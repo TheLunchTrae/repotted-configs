@@ -44,7 +44,8 @@
       ],
       "profiles": [
         "Base Merge Rules.yaml",
-        "Actions Lockdown.yaml"
+        "Actions Lockdown.yaml",
+        "Owner Review.yaml"
       ]
     }
   ],
