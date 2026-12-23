@@ -43,7 +43,8 @@
         "TheLunchTrae/personal-site"
       ],
       "profiles": [
-        "Base Merge Rules.yaml"
+        "Base Merge Rules.yaml",
+        "Actions Lockdown.yaml"
       ]
     }
   ],
