@@ -86,6 +86,12 @@
     "thelunchtrae/engram": {
       "profiles": [
         "Engram.yaml"
+      ],
+      "applied": [
+        {
+          "profile": "Engram.yaml",
+          "version": "78620c6e6462c2c93c5c750042a23a2e9aa1f0d73b32d10dc519f1d7bbbd6753"
+        }
       ]
     }
   }
