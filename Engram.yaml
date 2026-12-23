@@ -1,0 +1,7 @@
+owner_type: user
+actions:
+  selected_actions:
+    github_owned_allowed: true
+    verified_allowed: false
+    patterns_allowed:
+      - geode-sdk/build-geode-mod-docker@*
