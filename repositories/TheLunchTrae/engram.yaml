@@ -1,8 +1,7 @@
-owner_type: user
+kind: repository
+apply_to: TheLunchTrae/engram
 actions:
   selected_actions:
-    github_owned_allowed: true
-    verified_allowed: false
-    patterns_allowed:
+    additional_patterns_allowed:
       - geode-sdk/build-geode-mod-docker@*
   sha_pinning_required: false

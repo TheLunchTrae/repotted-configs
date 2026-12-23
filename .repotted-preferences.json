@@ -204,9 +204,7 @@
       ]
     },
     "thelunchtrae/engram": {
-      "profiles": [
-        "Engram.yaml"
-      ],
+      "profiles": [],
       "applied": [
         {
           "profile": "Base Merge Rules.yaml",
