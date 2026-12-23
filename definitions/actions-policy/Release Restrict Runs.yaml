@@ -1,0 +1,22 @@
+kind: actions-policy
+actions_policies:
+  - name: "Release: Restrict runs"
+    enforcement: active
+    conditions:
+      workflow_path:
+        include:
+          - .github/workflows/release.yml
+          - .github/workflows/release-cli.yml
+          - .github/workflows/deploy-web.yml
+          - .github/workflows/publish.yml
+        exclude: []
+    rules:
+      - type: restrict_actions_actors
+        parameters:
+          allowed_actors:
+            - id: 56175379
+              type: User
+      - type: restrict_action_events
+        parameters:
+          allowed_events:
+            - workflow_dispatch

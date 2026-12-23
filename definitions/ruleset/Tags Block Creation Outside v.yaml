@@ -1,0 +1,15 @@
+kind: ruleset
+rulesets:
+  - name: "Other Tags: Block Creation"
+    target: tag
+    enforcement: active
+    bypass_actors: []
+    conditions:
+      ref_name:
+        exclude:
+          - refs/tags/v*
+          - refs/tags/*-v*
+        include:
+          - ~ALL
+    rules:
+      - type: creation

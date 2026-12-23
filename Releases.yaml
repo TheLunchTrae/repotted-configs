@@ -1,0 +1,16 @@
+owner_type: user
+references:
+  rulesets:
+    - definitions/ruleset/Tags Block Creation Outside v.yaml
+    - definitions/ruleset/Tags Block Updates and Deletion.yaml
+  actions_policies:
+    - definitions/actions-policy/Release Restrict Runs.yaml
+repository:
+  immutable_releases: true
+rulesets:
+  - name: "Tags: Restrict creation"
+    absent: true
+  - name: "Tags: Restrict updates and deletion"
+    absent: true
+  - name: "Version Tags: Block Creation"
+    absent: true

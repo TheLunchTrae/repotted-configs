@@ -1,0 +1,15 @@
+kind: ruleset
+rulesets:
+  - name: "Tags: Block Updates and Deletion"
+    target: tag
+    enforcement: active
+    bypass_actors: []
+    conditions:
+      ref_name:
+        exclude: []
+        include:
+          - ~ALL
+    rules:
+      - type: update
+      - type: deletion
+      - type: non_fast_forward
