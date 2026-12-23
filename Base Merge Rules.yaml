@@ -1,0 +1,40 @@
+owner_type: user
+references:
+  rulesets:
+    - definitions/ruleset/Main Block Creation and Deletion.yaml
+    - definitions/ruleset/Main Block Force Pushes.yaml
+    - definitions/ruleset/Main Require PR.yaml
+repository:
+  allow_auto_merge: true
+  allow_update_branch: true
+  delete_branch_on_merge: true
+  web_commit_signoff_required: true
+merge:
+  allow_merge_commit: false
+  allow_squash_merge: true
+  allow_rebase_merge: false
+  merge_commit_title: MERGE_MESSAGE
+  merge_commit_message: PR_TITLE
+  squash_merge_commit_title: PR_TITLE
+  squash_merge_commit_message: PR_BODY
+actions:
+  approval_policy: all_external_contributors
+security:
+  security_and_analysis:
+    secret_scanning:
+      status: enabled
+    secret_scanning_push_protection:
+      status: enabled
+  vulnerability_alerts: true
+  automated_security_fixes: true
+  private_vulnerability_reporting: true
+  code_scanning_default_setup:
+    state: not-configured
+    runner_type: standard
+    runner_label: null
+    query_suite: default
+    threat_model: remote
+  code_scanning_ai_scan:
+    pr_scan: disabled
+  dependabot_runner_settings:
+    runner_type: standard

@@ -1,0 +1,13 @@
+kind: ruleset
+rulesets:
+  - name: "Main: Block Force Pushes"
+    target: branch
+    enforcement: active
+    bypass_actors: []
+    conditions:
+      ref_name:
+        exclude: []
+        include:
+          - ~DEFAULT_BRANCH
+    rules:
+      - type: non_fast_forward

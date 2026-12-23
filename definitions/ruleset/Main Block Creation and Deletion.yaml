@@ -1,0 +1,14 @@
+kind: ruleset
+rulesets:
+  - name: "Main: Block Creation and Deletion"
+    target: branch
+    enforcement: active
+    bypass_actors: []
+    conditions:
+      ref_name:
+        exclude: []
+        include:
+          - ~DEFAULT_BRANCH
+    rules:
+      - type: creation
+      - type: deletion
