@@ -1,0 +1,103 @@
+owner_type: user
+repository:
+  default_branch: main
+  is_template: false
+  has_issues: false
+  has_projects: false
+  has_wiki: false
+  has_discussions: false
+  has_pull_requests: true
+  pull_request_creation_policy: collaborators_only
+  allow_auto_merge: true
+  allow_update_branch: true
+  delete_branch_on_merge: true
+  web_commit_signoff_required: true
+  immutable_releases: false
+  pull_request_creation_cap:
+    enabled: false
+merge:
+  allow_merge_commit: false
+  allow_squash_merge: true
+  allow_rebase_merge: false
+  squash_merge_commit_title: PR_TITLE
+  squash_merge_commit_message: PR_BODY
+actions:
+  enabled: true
+  sha_pinning_required: true
+  default_workflow_permissions: read
+  can_approve_pull_request_reviews: false
+  approval_policy: all_external_contributors
+  oidc_customization_sub:
+    use_default: true
+    use_immutable_subject: true
+  allowed_actions: selected
+  selected_actions:
+    github_owned_allowed: true
+    verified_allowed: false
+  access_level: none
+  artifact_and_log_retention:
+    days: 30
+security:
+  security_and_analysis:
+    secret_scanning:
+      status: enabled
+    secret_scanning_push_protection:
+      status: enabled
+  vulnerability_alerts: true
+  automated_security_fixes: true
+  private_vulnerability_reporting: false
+  dependabot_runner_settings:
+    runner_type: standard
+  code_scanning_default_setup:
+    state: configured
+    query_suite: default
+    threat_model: remote
+    runner_type: standard
+rulesets:
+  - name: Allow Merge
+    target: branch
+    enforcement: active
+    bypass_actors:
+      - actor_id: 5
+        actor_type: RepositoryRole
+        bypass_mode: exempt
+    conditions:
+      ref_name:
+        exclude: []
+        include:
+          - ~DEFAULT_BRANCH
+    rules:
+      - type: update
+      - type: non_fast_forward
+      - type: pull_request
+        parameters:
+          required_approving_review_count: 1
+          dismiss_stale_reviews_on_push: true
+          required_reviewers: []
+          require_code_owner_review: true
+          require_last_push_approval: true
+          required_review_thread_resolution: false
+          require_extra_approval_for_unattributed_changes: false
+          allowed_merge_methods:
+            - squash
+  - name: PR Requirements
+    target: branch
+    enforcement: active
+    bypass_actors: []
+    conditions:
+      ref_name:
+        exclude: []
+        include:
+          - ~DEFAULT_BRANCH
+    rules:
+      - type: pull_request
+        parameters:
+          required_approving_review_count: 0
+          dismiss_stale_reviews_on_push: false
+          required_reviewers: []
+          require_code_owner_review: false
+          require_last_push_approval: false
+          required_review_thread_resolution: false
+          require_extra_approval_for_unattributed_changes: true
+          allowed_merge_methods:
+            - squash
