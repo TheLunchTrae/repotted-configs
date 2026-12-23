@@ -51,25 +51,6 @@
     }
   ],
   "repository-profiles": {
-    "thelunchtrae/ide-configs": {
-      "profiles": [],
-      "authoritative": [
-        "actions_policies",
-        "rulesets",
-        "environments"
-      ],
-      "appliedAuthoritative": [
-        "actions_policies",
-        "rulesets",
-        "environments"
-      ],
-      "applied": [
-        {
-          "profile": "Personal Config Repos.yaml",
-          "version": "07a9c654fab79071db177b73bad6cb0f7ec5a13431ce92253c161431e5a4d86d"
-        }
-      ]
-    },
     "thelunchtrae/opencode-configs": {
       "profiles": [],
       "applied": [
@@ -192,6 +173,20 @@
           "profile": "Releases.yaml",
           "version": "cb56779a41924f1f0c20318099b41ce698db6b82d34e0a83026a4ef53b1962e5"
         }
+      ]
+    },
+    "thelunchtrae/ide-configs": {
+      "profiles": [],
+      "authoritative": [
+        "actions_policies",
+        "rulesets",
+        "environments"
+      ],
+      "applied": [],
+      "appliedAuthoritative": [
+        "actions_policies",
+        "rulesets",
+        "environments"
       ]
     }
   }
