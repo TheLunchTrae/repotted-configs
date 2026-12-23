@@ -17,6 +17,10 @@
       ]
     },
     {
+      "name": "Personal",
+      "repositories": []
+    },
+    {
       "name": "Personal Configs",
       "repositories": [
         "TheLunchTrae/ide-configs",
