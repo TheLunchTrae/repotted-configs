@@ -17,16 +17,7 @@
       ]
     },
     {
-      "name": "Personal",
-      "repositories": [
-        "TheLunchTrae/ai-marketplace-plugins",
-        "TheLunchTrae/github-setup",
-        "TheLunchTrae/personal-setup",
-        "TheLunchTrae/personal-site"
-      ]
-    },
-    {
-      "name": "Personal Configs",
+      "name": "Configs",
       "repositories": [
         "TheLunchTrae/ide-configs",
         "TheLunchTrae/opencode-configs",
@@ -37,6 +28,15 @@
         "Personal Config Repos.yaml"
       ],
       "applyProfilesOnMove": true
+    },
+    {
+      "name": "Personal",
+      "repositories": [
+        "TheLunchTrae/ai-marketplace-plugins",
+        "TheLunchTrae/github-setup",
+        "TheLunchTrae/personal-setup",
+        "TheLunchTrae/personal-site"
+      ]
     }
   ],
   "repository-profiles": {
