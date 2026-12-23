@@ -5,3 +5,4 @@ actions:
     verified_allowed: false
     patterns_allowed:
       - geode-sdk/build-geode-mod-docker@*
+  sha_pinning_required: false
