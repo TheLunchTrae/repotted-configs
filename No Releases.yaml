@@ -1,0 +1,4 @@
+owner_type: user
+references:
+  rulesets:
+    - definitions/ruleset/Tags Block All.yaml

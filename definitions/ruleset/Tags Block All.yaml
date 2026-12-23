@@ -1,0 +1,16 @@
+kind: ruleset
+rulesets:
+  - name: "Tags: Block All"
+    target: tag
+    enforcement: active
+    bypass_actors: []
+    conditions:
+      ref_name:
+        exclude: []
+        include:
+          - ~ALL
+    rules:
+      - type: creation
+      - type: update
+      - type: deletion
+      - type: non_fast_forward
