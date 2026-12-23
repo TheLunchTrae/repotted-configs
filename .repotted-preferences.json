@@ -14,7 +14,15 @@
         "TheLunchTrae/repotted",
         "TheLunchTrae/compasslet",
         "TheLunchTrae/engram"
-      ]
+      ],
+      "profiles": [
+        "Base Merge Rules.yaml",
+        "Actions Lockdown.yaml",
+        "Quality Workflow.yaml",
+        "Owner Review.yaml",
+        "Releases.yaml"
+      ],
+      "applyProfilesOnMove": true
     },
     {
       "name": "Configs",
