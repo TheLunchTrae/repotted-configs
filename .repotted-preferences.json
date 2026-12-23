@@ -41,6 +41,9 @@
         "TheLunchTrae/github-setup",
         "TheLunchTrae/personal-setup",
         "TheLunchTrae/personal-site"
+      ],
+      "profiles": [
+        "Base Merge Rules.yaml"
       ]
     }
   ],
