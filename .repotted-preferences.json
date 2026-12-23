@@ -18,7 +18,12 @@
     },
     {
       "name": "Personal",
-      "repositories": []
+      "repositories": [
+        "TheLunchTrae/ai-marketplace-plugins",
+        "TheLunchTrae/github-setup",
+        "TheLunchTrae/personal-setup",
+        "TheLunchTrae/personal-site"
+      ]
     },
     {
       "name": "Personal Configs",
