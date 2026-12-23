@@ -97,6 +97,12 @@
     "thelunchtrae/personal-site": {
       "profiles": [
         "Quality Workflow.yaml"
+      ],
+      "applied": [
+        {
+          "profile": "Quality Workflow.yaml",
+          "version": "a5580f26aa367d6d85b0bfa00cfdeca45a89d533566bbefadf3c5ed846021eb9"
+        }
       ]
     }
   }
