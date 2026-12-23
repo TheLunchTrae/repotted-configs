@@ -33,7 +33,10 @@
         "TheLunchTrae/claude-code-configs",
         "TheLunchTrae/kilo-configs"
       ],
-      "applyProfilesOnMove": true
+      "applyProfilesOnMove": true,
+      "profiles": [
+        "Personal Config Repos.yaml"
+      ]
     },
     {
       "name": "Personal",
