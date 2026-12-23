@@ -1,0 +1,5 @@
+owner_type: user
+references:
+  rulesets:
+    - definitions/ruleset/Main Require Approval.yaml
+    - definitions/ruleset/Main Require Code Owner Review.yaml
