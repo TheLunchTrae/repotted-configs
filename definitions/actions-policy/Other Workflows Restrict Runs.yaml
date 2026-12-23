@@ -1,0 +1,32 @@
+kind: actions-policy
+actions_policies:
+  - name: "Other workflows: Restrict runs"
+    enforcement: active
+    conditions:
+      workflow_path:
+        include:
+          - ~ALL
+        exclude:
+          - .github/workflows/quality.yml
+          - .github/workflows/pr-title.yml
+          - .github/workflows/check-plugins.yml
+          - .github/workflows/release.yml
+          - .github/workflows/release-cli.yml
+          - .github/workflows/deploy-web.yml
+          - .github/workflows/pages.yml
+          - .github/workflows/wiki.yml
+          - .github/workflows/build.yml
+          - .github/workflows/tests.yml
+          - .github/workflows/check.yml
+          - .github/workflows/screenshots.yml
+          - .github/workflows/publish.yml
+    rules:
+      - type: restrict_actions_actors
+        parameters:
+          allowed_actors:
+            - id: 56175379
+              type: User
+      - type: restrict_action_events
+        parameters:
+          allowed_events:
+            - workflow_dispatch
