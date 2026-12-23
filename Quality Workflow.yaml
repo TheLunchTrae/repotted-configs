@@ -1,0 +1,4 @@
+owner_type: user
+references:
+  actions_policies:
+    - definitions/actions-policy/Quality Restrict Events.yaml
