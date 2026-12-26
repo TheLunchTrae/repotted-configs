@@ -33,10 +33,10 @@
         "TheLunchTrae/claude-code-configs",
         "TheLunchTrae/kilo-configs"
       ],
-      "applyProfilesOnMove": true,
       "profiles": [
         "Personal Config Repos.yaml"
-      ]
+      ],
+      "applyProfilesOnMove": true
     },
     {
       "name": "Personal",
@@ -44,7 +44,8 @@
         "TheLunchTrae/ai-marketplace-plugins",
         "TheLunchTrae/github-setup",
         "TheLunchTrae/personal-setup",
-        "TheLunchTrae/personal-site"
+        "TheLunchTrae/personal-site",
+        "TheLunchTrae/professional-site"
       ],
       "profiles": [
         "Base Merge Rules.yaml",
