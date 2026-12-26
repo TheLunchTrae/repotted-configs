@@ -206,33 +206,6 @@
         }
       ]
     },
-    "thelunchtrae/personal-site": {
-      "profiles": [
-        "Quality Workflow.yaml"
-      ],
-      "applied": [
-        {
-          "profile": "Base Merge Rules.yaml",
-          "version": "228d0231532d43e93385752625ee7c8a580268e0c4e46d30d58b1edba0b58b19"
-        },
-        {
-          "profile": "Actions Lockdown.yaml",
-          "version": "5237bf0420750e97a4d66325bcdee29a022a3b833253af02ce82f8bf9f4acc49"
-        },
-        {
-          "profile": "Owner Review.yaml",
-          "version": "289a952b5b5f9df6f4e863a25a0b9755a5932d6d0a56a86289ed02da7f76644f"
-        },
-        {
-          "profile": "Releases.yaml",
-          "version": "cb56779a41924f1f0c20318099b41ce698db6b82d34e0a83026a4ef53b1962e5"
-        },
-        {
-          "profile": "Quality Workflow.yaml",
-          "version": "a5580f26aa367d6d85b0bfa00cfdeca45a89d533566bbefadf3c5ed846021eb9"
-        }
-      ]
-    },
     "thelunchtrae/ai-marketplace-plugins": {
       "profiles": [],
       "applied": [
@@ -272,6 +245,33 @@
         {
           "profile": "Releases.yaml",
           "version": "cb56779a41924f1f0c20318099b41ce698db6b82d34e0a83026a4ef53b1962e5"
+        }
+      ]
+    },
+    "thelunchtrae/personal-site": {
+      "profiles": [
+        "Quality Workflow.yaml"
+      ],
+      "applied": [
+        {
+          "profile": "Base Merge Rules.yaml",
+          "version": "228d0231532d43e93385752625ee7c8a580268e0c4e46d30d58b1edba0b58b19"
+        },
+        {
+          "profile": "Actions Lockdown.yaml",
+          "version": "5237bf0420750e97a4d66325bcdee29a022a3b833253af02ce82f8bf9f4acc49"
+        },
+        {
+          "profile": "Owner Review.yaml",
+          "version": "289a952b5b5f9df6f4e863a25a0b9755a5932d6d0a56a86289ed02da7f76644f"
+        },
+        {
+          "profile": "Releases.yaml",
+          "version": "cb56779a41924f1f0c20318099b41ce698db6b82d34e0a83026a4ef53b1962e5"
+        },
+        {
+          "profile": "Quality Workflow.yaml",
+          "version": "a5580f26aa367d6d85b0bfa00cfdeca45a89d533566bbefadf3c5ed846021eb9"
         }
       ]
     }
